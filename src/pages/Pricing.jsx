@@ -33,7 +33,21 @@ function Pricing() {
         buttonText: 'Get Pro',
         buttonVariant: 'primary',
     };
-
+    const nanatPlan = {
+        title: 'Nanat',
+        priceAmount: '$30',
+        pricePeriod: '/mo.',
+        includesText: 'Everything in Pro, plus:',
+        features: [
+            'Unlimited Agent requests',
+            'Unlimited Tab completions',
+            'Background Agents',
+            'Maximum context windows',
+            'More things Nanat',
+        ],
+        buttonText: 'Get Nanat',
+        buttonVariant: 'primary',
+    };
     return (
         // <> is a React Fragment — groups elements without adding extra HTML divs
         <>
@@ -43,6 +57,7 @@ function Pricing() {
                 {/* This is the same as: title="Hobby" price="Free" includesText="Includes:" etc. */}
                 <PricingCard {...hobbyPlan} />
                 <PricingCard {...proPlan} />
+                <PricingCard {...nanatPlan} />
             </div>
         </>
     );
